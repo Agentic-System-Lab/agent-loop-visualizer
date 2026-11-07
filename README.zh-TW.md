@@ -62,6 +62,10 @@ just sandbox    # 選用：「讓模型寫程式」用的沙箱（約 400 MB）�
 | [測試](docs/testing.zh-TW.md) | 指令、假的模型和假的 pi，以及每個測試檔測什麼 |
 | [已知限制](docs/limitations.zh-TW.md) | 實測速度、小模型會犯的錯，以及每個 backend 和 harness 的限制 |
 
+## 參與貢獻
+
+歡迎提問、回報問題、修正翻譯或送程式碼，中文或英文都可以：「[參與貢獻](CONTRIBUTING.zh-TW.md)」說明怎麼回報問題、準備環境、檢查修改和送 pull request。
+
 ## 授權
 
 本專案的程式碼以 [Apache License 2.0](LICENSE) 授權。Gemma 4 模型權重和它的 MTP 草稿模型由 Google 以 Apache 2.0 釋出（見[模型卡](https://huggingface.co/google/gemma-4-E2B-it)、[草稿模型卡](https://huggingface.co/google/gemma-4-E2B-it-assistant)），Qwen3.5 模型權重由 Alibaba 的 Qwen 團隊以 Apache 2.0 釋出（見[模型卡](https://huggingface.co/Qwen/Qwen3.5-0.8B)），都不包含在本專案裡。`app/assets/examples/speech.flac` 是 [LibriSpeech ASR 語料庫](https://www.openslr.org/12)（Panayotov 等人，2015，取自 LibriVox 的朗讀）的第 1272-128104-0000 句，以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權；其他範例檔（`receipt.png`、`ball.mp4`、`sales.csv`）和 logo 是為本專案製作的。

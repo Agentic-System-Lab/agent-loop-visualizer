@@ -37,8 +37,8 @@ uv run --isolated --no-project --with pygments --with pytest pytest tests/test_g
 The justfile gives these commands names for [just](https://github.com/casey/just) (`just` lists them, `just check` runs
 what checks.yml runs, `just download` the models at their `REVISIONS`). Each recipe is the command above, so nothing needs
 just. The READMEs' Quick start and docs/ run the recipes by name and give the command behind each (docs/setup.md's
-"The commands by name", 用 just 跑這些指令 in setup.zh-TW.md, docs/testing.md, docs/vllm.md and docs/architecture.md, each
-with its .zh-TW.md twin): a change to a command here changes its recipe and those lines too.
+"The commands by name", 用 just 跑這些指令 in setup.zh-TW.md, docs/testing.md, docs/vllm.md, docs/architecture.md and
+CONTRIBUTING.md, each with its .zh-TW.md twin): a change to a command here changes its recipe and those lines too.
 
 Ruff lints and mypy checks types (both set up in pyproject.toml), and .github/workflows/checks.yml runs them and
 `uv run pytest` on every pull request and every push to main, and in a job of its own tests and builds the guide with
@@ -243,7 +243,10 @@ import Backend`, `from app import render`); pytest puts that folder on the path 
 ## Keep the READMEs and docs/ in step
 
 README.md (English) and README.zh-TW.md (Traditional Chinese) stay short: what the project is and does, the
-quick start, the experiments, a table of the pages in docs/, and the license. The detail lives in docs/, one
+quick start, the experiments, a table of the pages in docs/, a line pointing to CONTRIBUTING.md, and the license.
+CONTRIBUTING.md and CONTRIBUTING.zh-TW.md, beside them, tell people how to report a problem and what a change needs
+(the rules above that a change runs into most, the checks, the commit and pull request): a change to those rules or
+to the checks updates both. The detail lives in docs/, one
 page per topic, each `<name>.md` in English beside `<name>.zh-TW.md` in Chinese: page (each part of the page,
 what it shows, and its section of the Unit 01 reading), setup (every requirement, where the models go, the commands by name), architecture (the layout, the event list, the
 two languages, adding a model, the models' formats), decoding (the decoding loop, MTP and its measured
